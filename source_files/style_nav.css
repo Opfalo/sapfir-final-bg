@@ -564,3 +564,37 @@ header .logo {
         max-width: 200px;
     }
 }
+/* Постоянно видимо и по-голямо меню на десктоп */
+@media (min-width: 992px) {
+  #toggle-nav {
+    display: none !important;
+  }
+  #menu {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    position: static !important;
+    width: 100% !important;
+    background: #fff !important;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.08) !important;
+    padding: 8px 0 !important;
+  }
+  #menu > .table.center,
+  #menu ul {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    flex-wrap: wrap !important;
+    margin: 0 auto !important;
+  }
+  #menu ul li a {
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    color: #333 !important;
+    padding: 10px 20px !important;
+    letter-spacing: 0.5px !important;
+  }
+  #menu ul li a:hover {
+    color: #e67e22 !important;
+  }
+}
