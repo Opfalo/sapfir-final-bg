@@ -603,4 +603,29 @@ header .logo {
     color: #e67e22 !important;
   }
 }
+/* По-видим и центриран текст за Опфало България във футъра */
+footer,
+footer .table,
+footer .table.center,
+footer p,
+footer div {
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+footer p,
+footer span,
+footer a {
+  font-size: 16px !important;
+  line-height: 1.6 !important;
+  color: #333333 !important;
+  font-weight: 500 !important;
+}
+
+footer a {
+  color: #d35400 !important;
+  font-weight: 700 !important;
+  text-decoration: underline !important;
+}
 
