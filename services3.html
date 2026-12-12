@@ -467,125 +467,162 @@
 </div>
 
 <!-- descrizione estesa -->
+<!-- descrizione estesa -->
+<style>
+  .proc-card { border: 1px solid #e2e8f0; border-radius: 8px; padding: 22px; margin-bottom: 20px; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+  .proc-title { font-size: 20px; font-weight: 700; color: #1b365d; margin: 0 0 8px 0; }
+  .proc-meta { font-size: 15px; font-weight: 600; color: #d35400; margin-bottom: 14px; }
+  .proc-details summary { list-style: none; display: inline-block; background: #1b365d; color: #fff; padding: 9px 18px; border-radius: 4px; font-size: 14px; font-weight: 600; cursor: pointer; margin-right: 10px; user-select: none; }
+  .proc-details summary::-webkit-details-marker { display: none; }
+  .proc-details[open] summary { background: #2c5282; }
+  .proc-book { display: inline-block; border: 1px solid #1b365d; color: #1b365d; padding: 8px 18px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600; }
+  .proc-book:hover { background: #1b365d; color: #fff; text-decoration: none; }
+  .proc-body { margin-top: 16px; padding-top: 16px; border-top: 1px solid #edf2f7; font-size: 15px; line-height: 1.65; color: #333; }
+  .proc-body ul { padding-left: 20px; margin: 10px 0; }
+  .proc-body li { margin-bottom: 6px; }
+</style>
+
 <div class="container" style="padding: 45px 15px 60px 15px;">
 
-  <!-- Визитка на специалиста -->
-  <div style="background: #f4f8fb; border-left: 4px solid #1b365d; padding: 25px; border-radius: 6px; margin-bottom: 40px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+  <!-- Визитка на специалиста Илияна Кръстева -->
+  <div style="background: #f4f8fb; border-left: 4px solid #1b365d; padding: 25px; border-radius: 8px; margin-bottom: 35px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
     <h2 style="font-size: 24px; font-weight: 700; color: #1b365d; margin-top: 0; margin-bottom: 10px;">
       Професионална грижа от медицински козметик Илияна Кръстева
     </h2>
-    <p style="font-size: 16px; line-height: 1.6; color: #444; margin-bottom: 18px;">
-      В Естетично студио Сапфир процедурите за лице се извършват с висок клас дермокозметика и модерна апаратура, съобразени с индивидуалните нужди на вашата кожа. Разгледайте подробната информация за всяка процедура по-долу:
+    <p style="font-size: 16px; line-height: 1.6; color: #444; margin-bottom: 16px;">
+      Дипломиран медицински козметик в Медицински колеж „Йорданка Филаретова“ към МУ – София (Отличен 5.63) с над 900 часа клиничен стаж и практически опит в естетичния сектор от 2021 г.
     </p>
-    <a href="face-procedures/05-iliyana-krasteva.pdf" target="_blank" style="display: inline-block; background: #1b365d; color: #fff; padding: 10px 20px; border-radius: 4px; text-decoration: none; font-weight: 600; margin-right: 10px; margin-bottom: 8px;">
-      Биография: Илияна Кръстева (PDF)
-    </a>
-    <a href="face-procedures/08-konsultacia.pdf" target="_blank" style="display: inline-block; background: #e67e22; color: #fff; padding: 10px 20px; border-radius: 4px; text-decoration: none; font-weight: 600; margin-bottom: 8px;">
-      Консултация при медицински козметик (PDF)
-    </a>
+    <details class="proc-details">
+      <summary>Виж биография и квалификация ▼</summary>
+      <a href="book.html" class="proc-book">Запази консултация</a>
+      <div class="proc-body">
+        <p><strong>Академично образование и специализации:</strong></p>
+        <ul>
+          <li><strong>Медицински козметик</strong> – Медицински колеж „Йорданка Филаретова“ към Медицински университет – София (2026 г., Отличен 5.63, над 900 часа клинична практика).</li>
+          <li><strong>Надграждащи специалности в НСА „Васил Левски“ – София:</strong> Магистърска програма „SPA култура, хидро, лито и таласо практики“ и Бакалавърска програма „Медицинска сестра“.</li>
+          <li><strong>Сертифициран наставник</strong> за практическо обучение на бъдещи медицински козметици.</li>
+          <li><strong>Основни области на практика:</strong> Anti-age и регенериращи терапии, контрол на мазна и акнеична кожа, терапии за чувствителна и розацейна кожа, скулптуриращи и антицелулитни практики, изготвяне на индивидуален Home-Care протокол.</li>
+        </ul>
+      </div>
+    </details>
   </div>
 
-  <!-- Списък с всички процедури за лице -->
-  <div class="row">
-
-    <div class="col-md-6" style="margin-bottom: 22px;">
-      <div style="border: 1px solid #e2e8f0; border-radius: 6px; padding: 20px; height: 100%; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.04);">
-        <h3 style="font-size: 19px; font-weight: 700; color: #1b365d; margin-top: 0; margin-bottom: 14px;">Anti-age терапия за лице, шия и деколте Bellaction</h3>
-        <a href="face-procedures/01-bellaction.pdf" target="_blank" style="display: inline-block; background: #1b365d; color: #fff; padding: 8px 16px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600; margin-right: 8px;">Виж описание (PDF)</a>
-        <a href="book.html" style="display: inline-block; border: 1px solid #1b365d; color: #1b365d; padding: 7px 15px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600;">Запази час</a>
+  <!-- 1. Консултация при медицински козметик -->
+  <div class="proc-card">
+    <h3 class="proc-title">Консултация при медицински козметик</h3>
+    <div class="proc-meta">Времетраене: 30–60 мин. &nbsp;|&nbsp; Цена: €40</div>
+    <details class="proc-details">
+      <summary>Виж описание ▼</summary>
+      <a href="book.html" class="proc-book">Запази час</a>
+      <div class="proc-body">
+        <p>Задълбочен аналитичен преглед и детайлна диагностика на състоянието на кожата, при който се определят индивидуалните ѝ нужди и се изготвя персонализиран план от професионални процедури и домашна грижа.</p>
+        <ul>
+          <li><strong>Точна диагностика:</strong> Определяне на реалния тип кожа, нивото на хидратация, кожната бариера, пигментации или зачервявания.</li>
+          <li><strong>Персонализиран план:</strong> Подбор на най-подходящите терапии според вашите цели и бюджет, без излишни проби и грешки.</li>
+          <li><strong>Оптимизиране на домашната рутина:</strong> Експертни насоки кои продукти и активни съставки да използвате у дома.</li>
+        </ul>
       </div>
-    </div>
-
-    <div class="col-md-6" style="margin-bottom: 22px;">
-      <div style="border: 1px solid #e2e8f0; border-radius: 6px; padding: 20px; height: 100%; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.04);">
-        <h3 style="font-size: 19px; font-weight: 700; color: #1b365d; margin-top: 0; margin-bottom: 14px;">LED терапия за лице и шия + ампула</h3>
-        <a href="face-procedures/02-led-terapia.pdf" target="_blank" style="display: inline-block; background: #1b365d; color: #fff; padding: 8px 16px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600; margin-right: 8px;">Виж описание (PDF)</a>
-        <a href="book.html" style="display: inline-block; border: 1px solid #1b365d; color: #1b365d; padding: 7px 15px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600;">Запази час</a>
-      </div>
-    </div>
-
-    <div class="col-md-6" style="margin-bottom: 22px;">
-      <div style="border: 1px solid #e2e8f0; border-radius: 6px; padding: 20px; height: 100%; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.04);">
-        <h3 style="font-size: 19px; font-weight: 700; color: #1b365d; margin-top: 0; margin-bottom: 14px;">Антиоксидантна терапия за сияйна кожа Power C+</h3>
-        <a href="face-procedures/03-power-c.pdf" target="_blank" style="display: inline-block; background: #1b365d; color: #fff; padding: 8px 16px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600; margin-right: 8px;">Виж описание (PDF)</a>
-        <a href="book.html" style="display: inline-block; border: 1px solid #1b365d; color: #1b365d; padding: 7px 15px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600;">Запази час</a>
-      </div>
-    </div>
-
-    <div class="col-md-6" style="margin-bottom: 22px;">
-      <div style="border: 1px solid #e2e8f0; border-radius: 6px; padding: 20px; height: 100%; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.04);">
-        <h3 style="font-size: 19px; font-weight: 700; color: #1b365d; margin-top: 0; margin-bottom: 14px;">Безиглена мезотерапия</h3>
-        <a href="face-procedures/04-beziglena-mezoterapia.pdf" target="_blank" style="display: inline-block; background: #1b365d; color: #fff; padding: 8px 16px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600; margin-right: 8px;">Виж описание (PDF)</a>
-        <a href="book.html" style="display: inline-block; border: 1px solid #1b365d; color: #1b365d; padding: 7px 15px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600;">Запази час</a>
-      </div>
-    </div>
-
-    <div class="col-md-6" style="margin-bottom: 22px;">
-      <div style="border: 1px solid #e2e8f0; border-radius: 6px; padding: 20px; height: 100%; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.04);">
-        <h3 style="font-size: 19px; font-weight: 700; color: #1b365d; margin-top: 0; margin-bottom: 14px;">Дълбока хидратираща терапия за лице Power Hyaluronic</h3>
-        <a href="face-procedures/06-power-hyaluronic.pdf" target="_blank" style="display: inline-block; background: #1b365d; color: #fff; padding: 8px 16px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600; margin-right: 8px;">Виж описание (PDF)</a>
-        <a href="book.html" style="display: inline-block; border: 1px solid #1b365d; color: #1b365d; padding: 7px 15px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600;">Запази час</a>
-      </div>
-    </div>
-
-    <div class="col-md-6" style="margin-bottom: 22px;">
-      <div style="border: 1px solid #e2e8f0; border-radius: 6px; padding: 20px; height: 100%; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.04);">
-        <h3 style="font-size: 19px; font-weight: 700; color: #1b365d; margin-top: 0; margin-bottom: 14px;">Козметично почистване на лице</h3>
-        <a href="face-procedures/07-pochistvane-lice.pdf" target="_blank" style="display: inline-block; background: #1b365d; color: #fff; padding: 8px 16px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600; margin-right: 8px;">Виж описание (PDF)</a>
-        <a href="book.html" style="display: inline-block; border: 1px solid #1b365d; color: #1b365d; padding: 7px 15px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600;">Запази час</a>
-      </div>
-    </div>
-
-    <div class="col-md-6" style="margin-bottom: 22px;">
-      <div style="border: 1px solid #e2e8f0; border-radius: 6px; padding: 20px; height: 100%; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.04);">
-        <h3 style="font-size: 19px; font-weight: 700; color: #1b365d; margin-top: 0; margin-bottom: 14px;">Луксозна SPA терапия с Anti-age ефект TP</h3>
-        <a href="face-procedures/09-spa-anti-age.pdf" target="_blank" style="display: inline-block; background: #1b365d; color: #fff; padding: 8px 16px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600; margin-right: 8px;">Виж описание (PDF)</a>
-        <a href="book.html" style="display: inline-block; border: 1px solid #1b365d; color: #1b365d; padding: 7px 15px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600;">Запази час</a>
-      </div>
-    </div>
-
-    <div class="col-md-6" style="margin-bottom: 22px;">
-      <div style="border: 1px solid #e2e8f0; border-radius: 6px; padding: 20px; height: 100%; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.04);">
-        <h3 style="font-size: 19px; font-weight: 700; color: #1b365d; margin-top: 0; margin-bottom: 14px;">Медицинско почистване на лице Clearist CTX</h3>
-        <a href="face-procedures/11-clearist-ctx.pdf" target="_blank" style="display: inline-block; background: #1b365d; color: #fff; padding: 8px 16px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600; margin-right: 8px;">Виж описание (PDF)</a>
-        <a href="book.html" style="display: inline-block; border: 1px solid #1b365d; color: #1b365d; padding: 7px 15px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600;">Запази час</a>
-      </div>
-    </div>
-
-    <div class="col-md-6" style="margin-bottom: 22px;">
-      <div style="border: 1px solid #e2e8f0; border-radius: 6px; padding: 20px; height: 100%; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.04);">
-        <h3 style="font-size: 19px; font-weight: 700; color: #1b365d; margin-top: 0; margin-bottom: 14px;">Микронидлинг терапия за лице, шия и скалп</h3>
-        <a href="face-procedures/12-mikronidling.pdf" target="_blank" style="display: inline-block; background: #1b365d; color: #fff; padding: 8px 16px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600; margin-right: 8px;">Виж описание (PDF)</a>
-        <a href="book.html" style="display: inline-block; border: 1px solid #1b365d; color: #1b365d; padding: 7px 15px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600;">Запази час</a>
-      </div>
-    </div>
-
-    <div class="col-md-6" style="margin-bottom: 22px;">
-      <div style="border: 1px solid #e2e8f0; border-radius: 6px; padding: 20px; height: 100%; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.04);">
-        <h3 style="font-size: 19px; font-weight: 700; color: #1b365d; margin-top: 0; margin-bottom: 14px;">Успокояваща терапия за чувствителна кожа Aquatherm</h3>
-        <a href="face-procedures/13-aquatherm.pdf" target="_blank" style="display: inline-block; background: #1b365d; color: #fff; padding: 8px 16px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600; margin-right: 8px;">Виж описание (PDF)</a>
-        <a href="book.html" style="display: inline-block; border: 1px solid #1b365d; color: #1b365d; padding: 7px 15px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600;">Запази час</a>
-      </div>
-    </div>
-
-    <div class="col-md-6" style="margin-bottom: 22px;">
-      <div style="border: 1px solid #e2e8f0; border-radius: 6px; padding: 20px; height: 100%; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.04);">
-        <h3 style="font-size: 19px; font-weight: 700; color: #1b365d; margin-top: 0; margin-bottom: 14px;">Химичен пилинг BioRePeel CL3</h3>
-        <a href="face-procedures/14-biorepeel.pdf" target="_blank" style="display: inline-block; background: #1b365d; color: #fff; padding: 8px 16px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600; margin-right: 8px;">Виж описание (PDF)</a>
-        <a href="book.html" style="display: inline-block; border: 1px solid #1b365d; color: #1b365d; padding: 7px 15px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600;">Запази час</a>
-      </div>
-    </div>
-
-    <div class="col-md-6" style="margin-bottom: 22px;">
-      <div style="border: 1px solid #e2e8f0; border-radius: 6px; padding: 20px; height: 100%; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.04);">
-        <h3 style="font-size: 19px; font-weight: 700; color: #1b365d; margin-top: 0; margin-bottom: 14px;">Медицинско почистване на гръб</h3>
-        <a href="face-procedures/10-pochistvane-grab.pdf" target="_blank" style="display: inline-block; background: #1b365d; color: #fff; padding: 8px 16px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600; margin-right: 8px;">Виж описание (PDF)</a>
-        <a href="book.html" style="display: inline-block; border: 1px solid #1b365d; color: #1b365d; padding: 7px 15px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600;">Запази час</a>
-      </div>
-    </div>
-
+    </details>
   </div>
-</div>
+
+  <!-- 2. Anti-age терапия Bellaction Duo -->
+  <div class="proc-card">
+    <h3 class="proc-title">Anti-age терапия за лице, шия и деколте Bellaction Duo</h3>
+    <div class="proc-meta">Времетраене: 60 мин. &nbsp;|&nbsp; Цена: €60 &nbsp;|&nbsp; Пакет 6 процедури: €300 (5 + 1 безплатна)</div>
+    <details class="proc-details">
+      <summary>Виж описание ▼</summary>
+      <a href="book.html" class="proc-book">Запази час</a>
+      <div class="proc-body">
+        <p>Патентована испанска система за дълбок физиоактивен масаж чрез контролирана компресия и плъзгане (без вакуум и разтягане на кожата). Прониква до най-фините лицеви мускули и стимулира естествените възстановителни процеси с видими резултати още след първата процедура.</p>
+        <ul>
+          <li><strong>Истински лифтинг ефект:</strong> Стяга, повдига и възстановява естествения лицев контур.</li>
+          <li><strong>Гладка и еластична кожа:</strong> Изглажда фините линии и намалява динамичните бръчки.</li>
+          <li><strong>Свеж и отпочинал поглед:</strong> Намалява подпухналостта и тъмните кръгове около очите.</li>
+          <li><strong>Дълбока детоксикация:</strong> Подобрява микроциркулацията, лимфния дренаж и стяга деликатната зона на шията и деколтето.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+
+  <!-- 3. LED терапия за лице и шия + ампула -->
+  <div class="proc-card">
+    <h3 class="proc-title">LED терапия за лице и шия + ампула</h3>
+    <div class="proc-meta">Времетраене: 30 мин. &nbsp;|&nbsp; Цена: €25</div>
+    <details class="proc-details">
+      <summary>Виж описание ▼</summary>
+      <a href="book.html" class="proc-book">Запази час</a>
+      <div class="proc-body">
+        <p>Неинвазивна фотодинамична процедура, която комбинира различните спектри на LED светлината с висококонцентрирана ампула. Светлината действа като катализатор за многократно по-дълбоко усвояване на активните съставки без топлина и възстановителен период.</p>
+        <ul>
+          <li><strong>Червена светлина:</strong> Стимулира колагена и еластина, изглажда фините линии и уплътнява кожата.</li>
+          <li><strong>Синя светлина:</strong> Антибактериален ефект срещу акне (C. acnes) и успокояване на активни възпаления.</li>
+          <li><strong>Зелена / Жълта светлина:</strong> Изравнява тена, намалява пигментациите, подпухналостта и розацейните зачервявания.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+
+  <!-- 4. Антиоксидантна терапия Power C+ -->
+  <div class="proc-card">
+    <h3 class="proc-title">Антиоксидантна терапия за сияйна кожа Power C+ (Skeyndor)</h3>
+    <div class="proc-meta">Времетраене: 60 мин. &nbsp;|&nbsp; Цена: €55</div>
+    <details class="proc-details">
+      <summary>Виж описание ▼</summary>
+      <a href="book.html" class="proc-book">Запази час</a>
+      <div class="proc-body">
+        <p>Силно енергизираща процедура на испанската марка Skeyndor с висока концентрация на Витамин С, екстракт от нар и алое вера. Предназначена за повяхнала, стресирана и уморена кожа, неравномерен тен, слънчеви петна и първи фини линии.</p>
+        <ul>
+          <li><strong>Мощна антиоксидантна защита:</strong> Неутрализира свободните радикали от UV лъчи и замърсяване.</li>
+          <li><strong>Мигновен блясък и сияние:</strong> Премахва сивкавия оттенък и изсветлява хиперпигментациите.</li>
+          <li><strong>Синтез на колаген и хидратация:</strong> Подобрява плътността и еластичността на лицето.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+
+  <!-- 5. Безиглена мезотерапия -->
+  <div class="proc-card">
+    <h3 class="proc-title">Безиглена мезотерапия</h3>
+    <div class="proc-meta">Лице: 60 мин. – €45 &nbsp;|&nbsp; Лице и шия: 75 мин. – €55</div>
+    <details class="proc-details">
+      <summary>Виж описание ▼</summary>
+      <a href="book.html" class="proc-book">Запази час</a>
+      <div class="proc-body">
+        <p>Напълно безболезнена процедура, която чрез електропорация и електроосмоза доставя хиалуронова киселина, витамини, пептиди и антиоксиданти в дълбоките слоеве на кожата без игли и без възстановителен период.</p>
+        <ul>
+          <li><strong>Дълбока хидратация и подхранване</strong> с максимално усвояване на активните съставки.</li>
+          <li><strong>Интензивен Anti-Age и стягащ ефект</strong> върху овала на лицето и шията.</li>
+          <li><strong>Изравняване на тена и мигновен блясък</strong> още след първата сесия.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+
+  <!-- 6. Дълбока хидратираща терапия Power Hyaluronic -->
+  <div class="proc-card">
+    <h3 class="proc-title">Дълбока хидратираща терапия за лице Power Hyaluronic (Skeyndor)</h3>
+    <div class="proc-meta">Времетраене: 60 мин. &nbsp;|&nbsp; Цена: €65</div>
+    <details class="proc-details">
+      <summary>Виж описание ▼</summary>
+      <a href="book.html" class="proc-book">Запази час</a>
+      <div class="proc-body">
+        <p>Високоефективна терапия с ниско- и високомолекулна хиалуронова киселина, ксилитол и слънчогледов екстракт, която възстановява водния баланс на клетъчно ниво. Подходяща за всяка възраст и сезон при суха и дехидратирана кожа.</p>
+        <ul>
+          <li><strong>Дълбока хидратация без утежняване</strong> и заглаждане на фините линии от изсушаване.</li>
+          <li><strong>Възстановяване на кожната бариера:</strong> Премахва усещането за опънатост и лющене.</li>
+          <li><strong>Дълготрайно задържане на влагата</strong> и възвръщане на свежия, бистър тен.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+
+  <!-- 7. Козметично почистване на лице -->
+  <div class="proc-card">
+    <h3 class="proc-title">Козметично почистване на лице</h3>
+    <div class="proc-meta">Времетраене: 90 мин. &nbsp;|&nbsp; Цена: €40</div>
+    <details class="proc-details">
+      <summary>Виж описание ▼</summary>
+
 
 			
 		
