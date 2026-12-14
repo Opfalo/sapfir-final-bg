@@ -628,4 +628,39 @@ footer a {
   font-weight: 700 !important;
   text-decoration: underline !important;
 }
+/* Еднакъв голям и ярък хедър за всички страници */
+header .logo a span:first-child {
+  font-size: 28px !important;
+  font-weight: 800 !important;
+  color: #0284c7 !important;
+  letter-spacing: 1.5px !important;
+  white-space: nowrap !important;
+}
+header .logo a span:last-child {
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  color: #0f172a !important;
+  letter-spacing: 1.8px !important;
+  margin-top: 4px !important;
+  white-space: nowrap !important;
+}
+header .col-social a, header .left-bx a {
+  font-size: 20px !important;
+  color: #0284c7 !important;
+  margin-right: 12px !important;
+  transition: transform 0.2s, color 0.2s !important;
+}
+header .col-social a:hover, header .left-bx a:hover {
+  color: #0f172a !important;
+  transform: scale(1.15) !important;
+}
+header nav a, header ul li a, .menu-item a {
+  font-size: 14px !important;
+  font-weight: 800 !important;
+  color: #0f172a !important;
+  letter-spacing: 0.8px !important;
+}
+header nav a:hover, header ul li a:hover, .menu-item a:hover {
+  color: #0284c7 !important;
+}
 
