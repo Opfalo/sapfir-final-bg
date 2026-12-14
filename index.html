@@ -514,24 +514,24 @@
     color: #0284c7 !important;
   }
 
-    /* По-компактни цветни кутии и по-големи надписи под тях */
+    /* По-компактни цветни кутии и центрирани бели лога */
   .box-brand .box-square {
     height: 220px !important;
     min-height: 220px !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
+    padding-bottom: 0 !important;
+    position: relative !important;
   }
   .box-brand .box-square img.logo_up {
-    max-height: 95px !important;
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    max-height: 90px !important;
+    max-width: 75% !important;
     width: auto !important;
-    position: relative !important;
-    top: auto !important;
-    transform: none !important;
+    margin: 0 !important;
   }
-  .box-brand--text {
-    padding: 22px 18px !important;
-  }
+  
   .box-brand--text h2 {
     font-size: 21px !important;
     font-weight: 800 !important;
