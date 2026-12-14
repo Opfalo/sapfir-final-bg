@@ -319,6 +319,40 @@
 			<a  target="_blank"><i class="fab fa-instagram"></i></a>
 			<a  target="_blank"><i class="fab fa-twitter"></i></a>
 		</div><!-- /.col-social -->
+    <!-- ЕЗИЦИ BG / EN -->
+    <div id="google_translate_element" style="display:none;"></div>
+    <div class="lang-flags" style="display: inline-flex; align-items: center; gap: 10px; margin-left: 15px; vertical-align: middle;">
+      <a href="javascript:void(0)" onclick="changeLang('bg')" title="Български" style="display: inline-block; line-height: 0; border-radius: 3px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,0.2);">
+        <img src="https://flagcdn.com" alt="BG" style="width: 24px; height: 16px; display: block;">
+      </a>
+      <a href="javascript:void(0)" onclick="changeLang('en')" title="English" style="display: inline-block; line-height: 0; border-radius: 3px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,0.2);">
+        <img src="https://flagcdn.com" alt="EN" style="width: 24px; height: 16px; display: block;">
+      </a>
+    </div>
+    <style>
+      .goog-te-banner-frame.skiptranslate, .goog-te-gadget-icon, #goog-gt-tt, .goog-te-balloon-frame { display: none !important; }
+      body { top: 0px !important; position: static !important; }
+      .skiptranslate iframe { display: none !important; }
+    </style>
+    <script>
+      function googleTranslateElementInit() {
+        new google.translate.TranslateElement({ pageLanguage: 'bg', includedLanguages: 'bg,en', autoDisplay: false }, 'google_translate_element');
+      }
+      function changeLang(lang) {
+        if (lang === 'bg') {
+          document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+          document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=." + location.hostname;
+          location.reload();
+          return;
+        }
+        var select = document.querySelector('.goog-te-combo');
+        if (select) {
+          select.value = lang;
+          select.dispatchEvent(new Event('change'));
+        }
+      }
+    </script>
+    <script src="https://google.com"></script>
 
 		
 	</div><!-- /.left-bx -->
