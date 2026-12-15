@@ -668,9 +668,15 @@ footer.sapfir-new-footer div[style*="text-align: left"],
 footer.sapfir-new-footer div[style*="text-align: left"] div {
   text-align: left !important;
 }
-#submenu-lampade, .menu-dropdown, .custom-submenu {
+header div[id^="submenu-"],
+header .custom-submenu,
+header .menu-dropdown,
+.custom-submenu {
   background-color: #ffffff !important;
+  opacity: 1 !important;
   box-shadow: 0 12px 28px rgba(15, 23, 42, 0.15) !important;
-  z-index: 9999 !important;
+  border-top: 1px solid #e2e8f0 !important;
+  z-index: 99999 !important;
 }
+
 
