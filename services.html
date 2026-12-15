@@ -559,23 +559,44 @@
 
 
 
-<footer>
-	<div class="container-fluid grey">
-	<div class="col-md-12">
-		
-        
-        <div class="col-md-6 wow bounceInLeft">
-<p>© 2026 Естетично Студио Сапфир | Всички права запазени</p>
-</div><!-- /.col-md-6 -->
-
-        <div class="col-md-3" style="float:right;">
-			
-            <!-- Go to www.addthis.com/dashboard to customize your tools -->
-                <div class="addthis_inline_share_toolbox"></div>
-</div><!-- /.col-md-6 -->
-
-
-</div></div><!-- /.container-fluid -->
+<!-- НОВ ИЗЧИСТЕН ФУТЪР В СТИЛА НА OPFALO -->
+<style>
+  footer.sapfir-new-footer a { text-decoration: none !important; color: #0284c7 !important; }
+  footer.sapfir-new-footer a:hover { text-decoration: underline !important; }
+  footer.sapfir-new-footer .ft-logo-main { font-size: 28px !important; font-weight: 800 !important; color: #0284c7 !important; letter-spacing: 1.5px !important; display: block !important; line-height: 1.2 !important; }
+  footer.sapfir-new-footer .ft-logo-sub { font-size: 12px !important; font-weight: 700 !important; color: #0f172a !important; letter-spacing: 2px !important; display: block !important; margin-top: 4px !important; }
+</style>
+<footer class="sapfir-new-footer" style="background-color: #f0f9ff; border-top: 2px solid #bae6fd; padding: 48px 20px 36px 20px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #1e293b;">
+  <div style="max-width: 1140px; margin: 0 auto;">
+    <div style="text-align: center; margin-bottom: 28px;">
+      <a href="index.html" style="text-decoration: none; display: inline-block;">
+        <span class="ft-logo-main">Естетично Студио Сапфир</span>
+        <span class="ft-logo-sub">Естетични процедури • Лазерна Епилация</span>
+      </a>
+    </div>
+    <hr style="border: 0; border-top: 1px solid #bae6fd; margin: 0 0 28px 0;">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px;">
+      <div style="text-align: left; font-size: 14.5px; line-height: 1.75; color: #334155;">
+        <strong style="color: #0f172a; font-size: 15.5px; display: block;">Естетично Студио Сапфир</strong>
+        <div><a href="mailto:office@sapfir.bg" style="color: #334155; text-decoration: none;">office@sapfir.bg</a></div>
+        <div><a href="tel:+359886337233" style="color: #0284c7; font-weight: 700; text-decoration: none;">0886 337 233</a> <span style="color: #64748b; font-size: 13.5px;">(Илияна Кръстева – медицински козметик)</span></div>
+        <div><a href="tel:+359889341125" style="color: #0284c7; font-weight: 700; text-decoration: none;">+359 889 341 125</a> <span style="color: #64748b; font-size: 13.5px;">(Десислава Чакърова)</span></div>
+        <div><a href="tel:+35970011119" style="color: #0284c7; font-weight: 700; text-decoration: none;">0700 11 119</a> <span style="color: #64748b; font-size: 13px;">(на цената на един градски разговор от цялата страна)</span></div>
+        <div>България, София, кв. Бъкстон, ул. Майор Горталов 5</div>
+        <div style="margin-top: 4px;">Официален вносител на апаратурата: <a href="https://opfalo.com" target="_blank" rel="noopener" style="color: #0f172a; font-weight: 700; text-decoration: underline;">Опфало България (opfalo.com)</a></div>
+      </div>
+      <div style="display: flex; align-items: center; gap: 16px; font-size: 18px;">
+        <a href="https://facebook.com" target="_blank" rel="noopener" title="Facebook" style="color: #0284c7; text-decoration: none;"><i class="fa fa-facebook"></i></a>
+        <a href="https://instagram.com" target="_blank" rel="noopener" title="Instagram" style="color: #0284c7; text-decoration: none;"><i class="fa fa-instagram"></i></a>
+        <a href="contacts.html" style="display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 700; color: #334155; text-decoration: none; margin-left: 6px;">
+          <span style="color: #f59e0b; font-size: 17px;">★</span> Оценете ни
+        </a>
+      </div>
+    </div>
+    <div style="text-align: center; margin-top: 28px; font-size: 13px; color: #64748b;">
+      © 2026 Естетично Студио Сапфир | Всички права запазени
+    </div>
+  </div>
 </footer>
 
 
@@ -594,4 +615,41 @@
 
 <!-- Go to www.addthis.com/dashboard to customize your tools -->
 <script type="text/javascript" src="//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-5c08e5dc7542a209"></script>
-</body></html>
+<!-- ПЛАВАЩ БУТОН ЗА ВРЪЗКА (WHATSAPP, VIBER, ОЦЕНЕТЕ НИ) -->
+<style>
+  .sapfir-float-wrap { position: fixed; right: 22px; bottom: 72px; z-index: 99999; display: flex; flex-direction: column; align-items: flex-end; gap: 10px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+  .sapfir-float-menu { display: none; flex-direction: column; align-items: flex-end; gap: 10px; margin-bottom: 4px; }
+  .sapfir-float-wrap.open .sapfir-float-menu { display: flex; }
+  .sapfir-float-item { display: flex; align-items: center; gap: 10px; text-decoration: none !important; transition: transform 0.2s; }
+  .sapfir-float-item:hover { transform: translateX(-3px); }
+  .sapfir-float-label { background: #ffffff; color: #0f172a; font-size: 13.5px; font-weight: 700; padding: 7px 14px; border-radius: 8px; box-shadow: 0 4px 14px rgba(15, 23, 42, 0.15); white-space: nowrap; }
+  .sapfir-float-circle { width: 46px; height: 46px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #ffffff; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2); }
+  .sapfir-float-main { width: 54px; height: 54px; border-radius: 50%; background: linear-gradient(135deg, #0284c7, #0369a1); color: #ffffff; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 20px rgba(2, 132, 199, 0.4); transition: transform 0.2s; }
+  .sapfir-float-main:hover { transform: scale(1.07); }
+</style>
+
+<div class="sapfir-float-wrap" id="sapfirFloatChat">
+  <div class="sapfir-float-menu">
+    <a href="contacts.html" class="sapfir-float-item">
+      <span class="sapfir-float-label">Оценете ни</span>
+      <span class="sapfir-float-circle" style="background: #f59e0b; font-size: 20px;">★</span>
+    </a>
+    <a href="https://whatsapp.com" target="_blank" rel="noopener" class="sapfir-float-item">
+      <span class="sapfir-float-label">WhatsApp</span>
+      <span class="sapfir-float-circle" style="background: #25D366;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+      </span>
+    </a>
+    <a href="viber://chat?number=%2B359886337233" class="sapfir-float-item">
+      <span class="sapfir-float-label">Viber</span>
+      <span class="sapfir-float-circle" style="background: #7360f2;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M11.398.002C9.473.028 5.331.344 3.014 2.467 1.294 4.177.696 6.679.633 9.798c-.066 3.119-.133 8.958 5.501 10.546h.005l-.005 2.421s-.037.98.61 1.179c.777.242 1.234-.5 1.977-1.302.41-.442.976-1.084 1.397-1.58 3.85.323 6.812-.417 7.149-.525.776-.253 5.165-.815 5.873-6.65.733-6.017-.352-9.827-2.299-11.519l-.002-.001C18.926.615 15.692.01 12.164 0c0 0-.289-.018-.766.002zm.068 1.662c.397-.003.635.013.635.013 2.989.008 5.712.502 7.314 1.954 1.647 1.425 2.517 4.661 1.894 9.734-.598 4.918-4.205 5.235-4.863 5.448-.282.091-2.885.738-6.165.518 0 0-2.441 2.936-3.204 3.704-.122.123-.261.17-.356.146-.134-.033-.17-.194-.168-.427l.019-3.997c-4.769-1.326-4.492-6.308-4.437-8.936.054-2.628.552-4.782 2.02-6.245 1.959-1.797 5.581-1.901 7.211-1.912zm.464 2.865a.442.442 0 0 0-.013.884c2.999.044 5.419 2.419 5.463 5.418a.442.442 0 0 0 .884-.013c-.051-3.479-2.855-6.238-6.334-6.289zm.816 1.842a.442.442 0 0 0-.049.883c1.825.102 3.285 1.561 3.387 3.387a.442.442 0 0 0 .883-.049c-.127-2.28-1.941-4.094-4.221-4.221zM8.31 5.619c-.382-.019-.782.132-1.084.426-.573.558-1.158 1.298-1.201 2.043-.051.883.297 1.958 1.278 3.694 1.391 2.463 3.449 4.497 5.932 5.859 1.737.981 2.811 1.329 3.694 1.278.745-.043 1.485-.628 2.043-1.201.471-.458.567-1.147.224-1.694-.541-.864-1.456-1.578-2.319-2.126-.534-.339-1.226-.255-1.663.203l-.608.638c-.266.279-.678.361-1.028.204-1.681-.753-3.035-2.107-3.788-3.788-.157-.35-.075-.762.204-1.028l.638-.608c.458-.437.542-1.129.203-1.663-.548-.863-1.262-1.778-2.126-2.319a1.36 1.36 0 0 0-.399-.122z"/></svg>
+      </span>
+    </a>
+  </div>
+  <button type="button" class="sapfir-float-main" onclick="document.getElementById('sapfirFloatChat').classList.toggle('open')" title="Свържете се с нас">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+  </button>
+</div>
+</body>
+</html>
