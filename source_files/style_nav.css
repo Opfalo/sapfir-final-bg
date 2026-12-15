@@ -669,7 +669,9 @@ footer.sapfir-new-footer div[style*="text-align: left"] div {
   text-align: left !important;
 }
 header div[id^="submenu-"],
+header div[id^="submenu-"] *,
 header .custom-submenu,
+header .custom-submenu *,
 header .menu-dropdown,
 .custom-submenu {
   background-color: #ffffff !important;
@@ -678,6 +680,7 @@ header .menu-dropdown,
   border-top: 1px solid #e2e8f0 !important;
   z-index: 99999 !important;
 }
+
 
 /* Заоблени сапфирено-сини бутони за КОНТАКТИ и ЗАПАЗИ ЧАС в подменюто */
 header .custom-submenu .subcategory a,
