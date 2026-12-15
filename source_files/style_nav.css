@@ -663,4 +663,14 @@ header nav a, header ul li a, .menu-item a {
 header nav a:hover, header ul li a:hover, .menu-item a:hover {
   color: #0284c7 !important;
 }
+/* Подравняване на новия футър и плътен бял фон на падащото меню */
+footer.sapfir-new-footer div[style*="text-align: left"],
+footer.sapfir-new-footer div[style*="text-align: left"] div {
+  text-align: left !important;
+}
+#submenu-lampade, .menu-dropdown, .custom-submenu {
+  background-color: #ffffff !important;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.15) !important;
+  z-index: 9999 !important;
+}
 
